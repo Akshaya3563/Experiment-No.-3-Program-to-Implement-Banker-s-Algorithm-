@@ -146,7 +146,6 @@ P4: 0 0 2
 
 <img width="565" height="828" alt="image" src="https://github.com/user-attachments/assets/974cf244-86ab-4ca0-a2b6-de90a203a882" />
 
-
 ## Result
 
 Thus, the Python program to implement the Banker's Algorithm was executed successfully, and the system state was determined. The safe sequence was obtained, confirming that the system is in a Safe State.
